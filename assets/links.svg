@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 112" width="480" height="112">
+<rect width="480" height="112" fill="#14152c" rx="14"/>
+<g stroke="#b4a6ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M50 54l11-11a14 14 0 0 1 20 20L70 74M58 58L47 69a14 14 0 0 1-20-20l11-11M41 56h26" transform="rotate(-35 54 56)"/><path stroke-width="3" d="M415 67l25-25m-22 0h22v22"/></g>
+<text x="104" y="69" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="38" fill="#f9f9ff">TinyURL</text></svg>
