@@ -15,9 +15,11 @@ Stuck on an algorithm problem? Reveal one hint at a time, from a gentle nudge to
 <td width="50%" valign="top">
 <a href="https://tinyurl-tan.vercel.app/"><img src="./assets/links.svg" width="100%" alt="Try TinyURL"></a>
 
-Shorten a URL and track clicks. Follow a request from short link creation through to the redirect.
+Paste a long URL, copy the short link, and share it. Each redirect counts as a click.
 
-**[Try TinyURL ↗](https://tinyurl-tan.vercel.app/)** · [Source](https://github.com/khojo666/tinyurl)
+[![Try TinyURL](./assets/try-tinyurl.svg)](https://tinyurl-tan.vercel.app/)
+
+[Test a short link ↗](https://tinyurl-tan.vercel.app/hJisLYb) · [Source](https://github.com/khojo666/tinyurl)
 
 </td>
 </tr>
