@@ -13,11 +13,11 @@ Stuck on an algorithm problem? Reveal one hint at a time, from a gentle nudge to
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/khojo666/tinyurl"><img src="./assets/links.svg" width="100%" alt="Explore TinyURL"></a>
+<a href="https://tinyurl-tan.vercel.app/"><img src="./assets/links.svg" width="100%" alt="Try TinyURL"></a>
 
 Shorten a URL and track clicks. Follow a request from short link creation through to the redirect.
 
-**[Explore TinyURL ↗](https://github.com/khojo666/tinyurl)** · [Redirect logic](https://github.com/khojo666/tinyurl/blob/main/app/%5Bslug%5D/route.ts)
+**[Try TinyURL ↗](https://tinyurl-tan.vercel.app/)** · [Source](https://github.com/khojo666/tinyurl)
 
 </td>
 </tr>
